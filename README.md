@@ -1,5 +1,5 @@
 # CSEH-BCP v1.0
-### Corporate Services & Enterprise Holdings — Cybersecurity Practical Assessment Lab
+### Corporate Services & Enterprise Holdings, Cybersecurity Practical Assessment Lab
 
 > A deliberately vulnerable, legacy-style corporate web application built as a controlled environment for practical web security assessment and cybersecurity training.
 
